@@ -24,7 +24,7 @@
     <!-- The build bits -->
     <file src="targets\PinMame.Native.android-arm64-v8a.targets" target="build\netstandard2.1" />
     <!-- Include libpinmame android-arm64-v8a binaries -->
-    <file src="libpinmame-android-arm64-v8a\libpinmame.*.so" target="runtimes\android-arm64-v8a\native" />
+    <file src="libpinmame-android-arm64-v8a\libpinmame.so" target="runtimes\android-arm64-v8a\native" />
     <!-- Include the license -->
     <file src="..\..\LICENSE.txt" />
     <!-- A dummy reference which prevents NuGet from adding any compilation references when this package is imported -->
