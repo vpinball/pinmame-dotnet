@@ -25,7 +25,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Win32.Registry" Version="4.7.0" />
-    <PackageReference Include="NLog" Version="4.7.13" />
+    <PackageReference Include="NLog" Version="4.7.15" />
     <!-- Dependency on native package - version injected at pack time -->
     <PackageReference Include="PinMame.Native" Version="$(PinMameNativePackageVersion)" Condition="'$(PinMameNativePackageVersion)' != ''" />
   </ItemGroup>
